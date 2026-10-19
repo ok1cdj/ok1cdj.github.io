@@ -15,6 +15,7 @@ summaryLength = 100
   showRelatedPosts = true
   logo = "/cdj.jpg"
   favicon = "/favicon.ico"
+  since = 2023
 
 [params.author]
   # Set only your "username" for default hosts and full URLs otherwise (e.g., "https://MyGitLab.org/username")
