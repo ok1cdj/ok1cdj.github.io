@@ -3,6 +3,7 @@ locale = 'en-us'
 title = 'New blog of OK1CDJ'
 theme = 'beautifulhugo'
 summaryLength = 100
+capitalizeListTitles = false
 
 [taxonomies]
   tag = "tags"
