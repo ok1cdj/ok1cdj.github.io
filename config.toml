@@ -4,6 +4,10 @@ title = 'New blog of OK1CDJ'
 theme = 'beautifulhugo'
 summaryLength = 100
 
+[taxonomies]
+  tag = "tags"
+  series = "series"
+
 [Params]
   rss = true
   comments = true
@@ -16,6 +20,8 @@ summaryLength = 100
   logo = "/cdj.jpg"
   favicon = "/favicon.ico"
   since = 2023
+  # Umami (stats.ok1cdj.com) - cookieless, no consent banner needed; empty = no tracking
+  umamiWebsiteId = "12995465-b95f-4448-9339-a825947074fc"
 
 [params.author]
   # Set only your "username" for default hosts and full URLs otherwise (e.g., "https://MyGitLab.org/username")

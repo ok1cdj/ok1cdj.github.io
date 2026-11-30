@@ -1,7 +1,7 @@
-<script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "ufb66v1gwp");
-</script>
+{{- with site.Params.umamiWebsiteId }}
+<script defer src="https://stats.ok1cdj.com/analytics-x7f2" data-website-id="{{ . }}" data-domains="www.ok1cdj.com,ok1cdj.com"></script>
+{{- end }}
+<style>
+  /* Post thumbnails on the list pages in full colour (the theme greys them out until hover) */
+  .post-image, .post-image:hover { filter: none; }
+</style>

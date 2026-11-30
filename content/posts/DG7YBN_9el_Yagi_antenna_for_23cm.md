@@ -3,9 +3,12 @@ title: "DG7YBN 9el. Yagi Antenna for 23cm"
 date: 2023-02-07T15:33:08+01:00
 draft: false
 tags: [Antenna,23cm,3DPrint]
+image: /img/YBN23_9m_by_OK1CDJ_Ant.jpg
 ---
 
 A short and easy to build 23 cm Yagi designed by  [DG7YBN](http://dg7ybn.de/1296MHz/YBN23_9m.htm) that provides a clean pattern and almost 14 dBi of gain.
+
+<!--more-->
 
 ![Antenna](/img/YBN23_9m_by_OK1CDJ_Ant.jpg	)
 
