@@ -1,0 +1,16 @@
+{{- /* Lists the published posts of this page's series (front matter "series"), oldest first.
+       Future-dated posts are not built yet, so they appear on their own once published. */ -}}
+{{- with index (.Page.Params.series | default slice) 0 }}
+  {{- $name := . }}
+  {{- with index site.Taxonomies.series (urlize .) }}
+<div class="alert alert-info callout" role="note">
+<h5 class="alert-heading">Series: {{ $name }}</h5>
+<ol>
+    {{- range .Pages.ByDate }}
+  <li>{{ if eq .RelPermalink $.Page.RelPermalink }}<strong>{{ .Title }}</strong> (this post){{ else }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</li>
+    {{- end }}
+</ol>
+{{ with $.Get 0 }}<p>{{ . | markdownify }}</p>{{ end }}
+</div>
+  {{- end }}
+{{- end }}
