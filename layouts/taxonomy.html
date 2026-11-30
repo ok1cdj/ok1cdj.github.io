@@ -2,6 +2,15 @@
 
 {{ $terms := .Data.Terms }}
 
+{{- /* A tag cloud: tag names with their post count; the posts are listed on each tag's own page */}}
+<style>
+  .tag-cloud {display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem;}
+  .tag-cloud a {display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.4rem 0.9rem; border-radius: 2rem;
+    border: 1px solid #0085a1; font-weight: 600; text-decoration: none;}
+  .tag-cloud a:hover, .tag-cloud a:focus {background: #0085a1; color: #fff;}
+  .tag-cloud .tag-count {font-size: 0.8em; font-weight: normal; opacity: 0.75;}
+</style>
+
 <div class="container{{ if .Params.fullWidth }}-fluid{{ end }}" role="main">
   <div class="row">
     <div class="{{ cond .Params.fullWidth "col-12" "col-md-10 offset-md-1" }}">
@@ -10,21 +19,9 @@
           {{ . }}
         </div>
       {{ end }}
-      <div class="terms-list">
-        {{ range $key, $value := $terms.Alphabetical }}
-          <div class="terms-item">
-            <div class="terms-item-header">
-              <a href="{{ $value.Page.RelPermalink }}">
-                {{ $value.Page.LinkTitle }}
-              </a>
-              <span class="terms-item-count">{{ $value.Count }}</span>
-            </div>
-            <div class="terms-item-pages">
-              {{ range $item := $value.Pages }}
-                <a href="{{ $item.RelPermalink }}" class="terms-item-page">{{ $item.Title }}</a>
-              {{ end }}
-            </div>
-          </div>
+      <div class="tag-cloud">
+        {{ range $terms.Alphabetical }}
+          <a href="{{ .Page.RelPermalink }}">#{{ .Page.LinkTitle }} <span class="tag-count">{{ .Count }}</span></a>
         {{ end }}
       </div>
     </div>
