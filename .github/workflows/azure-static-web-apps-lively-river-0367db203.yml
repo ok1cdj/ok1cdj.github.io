@@ -9,7 +9,7 @@ on:
     branches:
       - main
   schedule:
-    - cron: '0 6 * * *'   # daily 06:00 UTC (07:00/08:00 Prague) - publishes posts whose date has passed
+    - cron: '0 6,12 * * *'   # daily 06:00 + 12:00 UTC (backup in case GitHub skips a run) - publishes posts whose date has passed
   workflow_dispatch:       # manual "publish now" button
 
 jobs:
