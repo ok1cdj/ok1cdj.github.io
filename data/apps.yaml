@@ -7,8 +7,8 @@ apps:
     url: https://ft8web.ok1cdj.com/
     desc: FT8/FT4 client running entirely in the browser
   - name: kQSO
-    url: https://kqso.ok1cdj.com/
-    desc: Ham radio logger with a single smart input line
+    url: https://kqso.eu/
+    desc: Ham radio logger with one smart input line — type the whole QSO and it parses callsign, band/mode, report, serial or locator. Built for SOTA/POTA/WWFF activations, VHF contests and satellites; web, Android and iOS, free and without an account.
   - name: DX Radar
     url: https://dxradar.ok1cdj.com
     desc: DXpeditions, Clublog QSO status and live cluster/RBN spots
