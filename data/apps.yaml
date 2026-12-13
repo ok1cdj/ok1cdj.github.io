@@ -1,0 +1,23 @@
+# Featured web apps shown on the blog homepage (rendered by layouts/_shortcodes/apps.html).
+# Keep it to ~6 entries; the full list lives on the hub.
+hub: https://apps.ok1cdj.com
+
+apps:
+  - name: FT8Web
+    url: https://ft8web.ok1cdj.com/
+    desc: FT8/FT4 client running entirely in the browser
+  - name: kQSO
+    url: https://kqso.ok1cdj.com/
+    desc: Ham radio logger with a single smart input line
+  - name: DX Radar
+    url: https://dxradar.ok1cdj.com
+    desc: DXpeditions, Clublog QSO status and live cluster/RBN spots
+  - name: QO-100 Skimmer
+    url: https://qo100.ok1cdj.com
+    desc: FT8, FT4 and CW heard through the QO-100 NB transponder
+  - name: WSPR Antenna Lab
+    url: https://wsprlab.ok1cdj.com
+    desc: Compare antennas from real WSPR reception data
+  - name: Ham Radio Calculators
+    url: https://calc.ok1cdj.com
+    desc: Antenna, feedline and band calculators

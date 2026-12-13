@@ -1,0 +1,14 @@
+{{- /* Featured web apps from data/apps.yaml + link to the hub. Usage: {{< apps >}} */ -}}
+{{- $hub := hugo.Data.apps.hub | default "https://apps.ok1cdj.com" -}}
+<div class="alert alert-info callout apps-widget" role="note">
+<h5 class="alert-heading">Web apps for radio amateurs</h5>
+<div class="row">
+{{- range site.Data.apps.apps }}
+  <div class="col-sm-6">
+    <p class="mb-1"><a href="{{ .url }}"><strong>{{ .name }}</strong></a><br/>
+    <small>{{ .desc }}</small></p>
+  </div>
+{{- end }}
+</div>
+<p class="mb-0"><a href="{{ $hub }}"><strong>All apps &rarr;</strong></a> &middot; free, no install, works in the browser</p>
+</div>

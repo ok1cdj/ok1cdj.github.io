@@ -37,6 +37,10 @@ capitalizeListTitles = false
     url = ""
     weight = 1
 [[menu.main]]
+    name = "Apps"
+    url = "https://apps.ok1cdj.com"
+    weight = 2
+[[menu.main]]
     name = "Tags"
     url = "tags"
     weight = 3
