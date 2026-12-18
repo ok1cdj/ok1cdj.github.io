@@ -15,6 +15,9 @@ apps:
   - name: QO-100 Skimmer
     url: https://qo100.ok1cdj.com
     desc: FT8, FT4 and CW heard through the QO-100 NB transponder
+  - name: PathProfile
+    url: https://profile.ok1cdj.com
+    desc: Terrain profile, Fresnel zone and link budget for VHF and microwave paths
   - name: WSPR Antenna Lab
     url: https://wsprlab.ok1cdj.com
     desc: Compare antennas from real WSPR reception data
