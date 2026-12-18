@@ -1,6 +1,6 @@
 ---
 title: "PathProfile: Terrain Profiles and Line of Sight for VHF and Microwave Links"
-date: 2026-12-29T06:00:00+01:00
+date: 2026-12-18T12:00:00+01:00
 draft: false
 tags: [VHF, Microwave, Propagation, Web app, Tools]
 thumbnail: img/pathprofile/thumb.jpg
