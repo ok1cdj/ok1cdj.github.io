@@ -5,6 +5,9 @@ theme = 'beautifulhugo'
 summaryLength = 100
 capitalizeListTitles = false
 
+[pagination]
+  pagerSize = 5
+
 [taxonomies]
   tag = "tags"
   series = "series"
